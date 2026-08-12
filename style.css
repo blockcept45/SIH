@@ -1547,3 +1547,63 @@ footer {
     }
 
 }
+
+
+/* =====================================================
+   HACKATHON POSTER IMAGE
+===================================================== */
+
+.poster-image-container {
+
+    width: 100%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 15px;
+
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.04);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.35);
+
+}
+
+
+.hackathon-poster {
+
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+    border-radius: 12px;
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    .poster-image-container {
+
+        padding: 7px;
+
+        border-radius: 12px;
+
+    }
+
+    .hackathon-poster {
+
+        border-radius: 8px;
+
+    }
+
+}
