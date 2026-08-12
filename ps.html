@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SIH field-wise government problem statement structure with 150 SIH-style problems across 15 domains.">
+<title>SIH 2026 - Government Problem Statements</title>
+<link rel="icon" href="data:,">
+<style>
+:root {
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --text:#172033;
+  --muted:#64748b;
+  --border:#e5eaf1;
+  --primary:#2563eb;
+  --primary-dark:#1d4ed8;
+  --soft:#eff6ff;
+  --shadow:0 8px 30px rgba(15,23,42,.08);
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.5;
+}
+a { color:inherit; text-decoration:none; }
+.container { width:min(1200px, calc(100% - 32px)); margin:auto; }
+
+.hero {
+  background:linear-gradient(135deg,#0f172a,#1e40af);
+  color:white;
+  padding:56px 0 42px;
+}
+.hero .tag {
+  display:inline-block;
+  padding:7px 12px;
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:999px;
+  background:rgba(255,255,255,.1);
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.4px;
+}
+.hero h1 { margin:16px 0 8px; font-size:clamp(30px,5vw,48px); }
+.hero p { max-width:780px; margin:0; color:#dbeafe; font-size:17px; }
+
+.stats {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+  margin:-22px auto 30px;
+  position:relative;
+}
+.stat {
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:22px;
+  box-shadow:var(--shadow);
+  text-align:center;
+}
+.stat strong { display:block; font-size:30px; color:var(--primary); }
+.stat span { color:var(--muted); font-size:14px; }
+
+.toolbar {
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:rgba(244,247,251,.95);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--border);
+  padding:12px 0;
+}
+.toolbar-inner {
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+.search {
+  flex:1;
+  padding:12px 15px;
+  border:1px solid var(--border);
+  border-radius:10px;
+  font-size:15px;
+  outline:none;
+  background:white;
+}
+.search:focus { border-color:var(--primary); }
+select {
+  padding:12px;
+  border:1px solid var(--border);
+  border-radius:10px;
+  background:white;
+}
+
+.field-section {
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:18px;
+  margin:26px 0;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+}
+.section-head {
+  display:flex;
+  align-items:center;
+  gap:14px;
+  padding:20px 22px;
+  border-bottom:1px solid var(--border);
+  background:linear-gradient(90deg,var(--soft),#fff);
+}
+.section-number {
+  width:42px; height:42px;
+  display:grid; place-items:center;
+  border-radius:12px;
+  background:var(--primary);
+  color:white;
+  font-weight:800;
+}
+.section-head h2 { margin:0; font-size:21px; flex:1; }
+.count { color:var(--muted); font-size:13px; font-weight:700; }
+
+.table-wrap { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; min-width:650px; }
+th,td { padding:14px 16px; text-align:left; border-bottom:1px solid var(--border); }
+th { background:#f8fafc; font-size:13px; text-transform:uppercase; letter-spacing:.5px; color:#475569; }
+td:first-child { width:70px; font-weight:700; color:var(--primary); }
+tbody tr:hover { background:#f8fbff; }
+tbody tr:last-child td { border-bottom:0; }
+.tech {
+  display:inline-block;
+  padding:5px 9px;
+  background:#f1f5f9;
+  border-radius:7px;
+  font-size:12px;
+  font-weight:700;
+  color:#334155;
+}
+
+.note {
+  margin:30px 0 50px;
+  padding:18px 20px;
+  border-left:4px solid var(--primary);
+  background:#fff;
+  border-radius:10px;
+  color:#475569;
+  box-shadow:var(--shadow);
+}
+footer {
+  background:#0f172a;
+  color:#cbd5e1;
+  text-align:center;
+  padding:25px 15px;
+  font-size:13px;
+}
+
+@media (max-width:700px) {
+  .stats { grid-template-columns:1fr; margin-top:18px; }
+  .toolbar-inner { flex-direction:column; align-items:stretch; }
+  .section-head { align-items:flex-start; }
+  .count { display:none; }
+  .hero { padding:40px 0 30px; }
+}
+</style>
+</head>
+
+<body>
+<header class="hero">
+  <div class="container">
+    <span class="tag">SMART INDIA HACKATHON</span>
+    <h1>Government Problem Statements</h1>
+    <p>Field-wise SIH-style problem statements organized across 15 major domains for ideation and team shortlisting.</p>
+  </div>
+</header>
+
+<main class="container">
+  <div class="stats">
+    <div class="stat"><strong>15</strong><span>Major Fields</span></div>
+    <div class="stat"><strong>150</strong><span>Problem Statements</span></div>
+    <div class="stat"><strong>10</strong><span>Problems Per Field</span></div>
+  </div>
+
+  <div class="toolbar">
+    <div class="container toolbar-inner">
+      <input class="search" id="search" type="search" placeholder="Search problem, field or technology...">
+      <select id="fieldFilter">
+        <option value="all">All Fields</option>
+        <option value="field-1">1. 🤖 AI / ML</option><option value="field-2">2. 🌾 Agriculture</option><option value="field-3">3. 🏥 Healthcare</option><option value="field-4">4. 🚔 Police / Security</option><option value="field-5">5. 🚦 Traffic / Transport</option><option value="field-6">6. 🎓 Education</option><option value="field-7">7. 🌱 Environment</option><option value="field-8">8. 🏙️ Smart City</option><option value="field-9">9. 🏛️ Government Services / e-Governance</option><option value="field-10">10. 👩 Women &amp; Child Safety</option><option value="field-11">11. 💧 Water Management</option><option value="field-12">12. ⚡ Energy</option><option value="field-13">13. 🛰️ Defence / Geospatial</option><option value="field-14">14. 💼 Employment / Skill Development</option><option value="field-15">15. 💰 Finance / Tax / Fraud</option>
+      </select>
+    </div>
+  </div>
+
+  <div id="content">
+    
+    <section class="field-section" id="field-1">
+      <div class="section-head">
+        <span class="section-number">01</span>
+        <h2>1. 🤖 AI / ML</h2>
+        <span class="count">10 Problems</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Problem Statement</th><th>Technology</th></tr></thead>
+          <tbody><tr>
+            <td>1</td>
+            <td>AI-Based Government Service Assistant</td>
+            <td><span class="tech">AI / NLP</span></td>
+        </tr><tr>
+            <td>2</td>
+            <td>Intelligent Document Verification</td>
+            <td><span class="tech">AI / OCR</span></td>
+        </tr><tr>
+            <td>3</td>
+            <td>AI-Based Fraud Detection</td>
+            <td><span class="tech">ML</span></td>
+        </tr><tr>
+            <td>4</td>
+            <td>Citizen Grievance Classification</td>
+            <td><span class="tech">NLP / ML</span></td>
+        </tr><tr>
+            <td>5</td>
+            <td>Predictive Disaster Analysis</td>
+            <td><span class="tech">ML</span></td>
+        </tr><tr>
+            <td>6</td>
+            <td>AI-Based Traffic Prediction</td>
+            <td><span class="tech">ML</span></td>
+        </tr><tr>
+            <td>7</td>
+            <td>Intelligent Crop Disease Detection</td>
+            <td><span class="tech">Computer Vision</span></td>
+        </tr><tr>
+            <td>8</td>
+            <td>AI-Based Medical Assistance</td>
+            <td><span class="tech">AI / ML</span></td>
+        </tr><tr>
+            <td>9</td>
+            <td>Fake Information Detection</td>
+            <td><span class="tech">NLP / AI</span></td>
+        </tr><tr>
+            <td>10</td>
+            <td>Government Data Analytics Platform</td>
+            <td><span class="tech">AI / Big Data</span></td>
+        </tr></tbody>
+        </table>
+      </div>
+    </section>
+    
+    <section class="field-section" id="field-2">
+      <div class="section-head">
+        <span class="section-number">02</span>
+        <h2>2. 🌾 Agriculture</h2>
+        <span class="count">10 Problems</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Problem Statement</th><th>Technology</th></tr></thead>
+          <tbody><tr>
+            <td>1</td>
+            <td>IoT-Based Smart Irrigation</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>2</td>
+            <td>AI-Based Crop Disease Detection</td>
+            <td><span class="tech">AI / Computer Vision</span></td>
+        </tr><tr>
+            <td>3</td>
+            <td>Smart Crop Monitoring</td>
+            <td><span class="tech">IoT / ML</span></td>
+        </tr><tr>
+            <td>4</td>
+            <td>Crop Price Prediction</td>
+            <td><span class="tech">ML / Data Analytics</span></td>
+        </tr><tr>
+            <td>5</td>
+            <td>Smart Mandi Information System</td>
+            <td><span class="tech">Web / Mobile / API</span></td>
+        </tr><tr>
+            <td>6</td>
+            <td>Soil Health Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>7</td>
+            <td>Weather-Based Crop Advisory</td>
+            <td><span class="tech">AI / Weather API</span></td>
+        </tr><tr>
+            <td>8</td>
+            <td>Pest Detection System</td>
+            <td><span class="tech">Computer Vision</span></td>
+        </tr><tr>
+            <td>9</td>
+            <td>Crop Yield Prediction</td>
+            <td><span class="tech">ML</span></td>
+        </tr><tr>
+            <td>10</td>
+            <td>GIS-Based Farm Monitoring</td>
+            <td><span class="tech">GIS / IoT</span></td>
+        </tr></tbody>
+        </table>
+      </div>
+    </section>
+    
+    <section class="field-section" id="field-3">
+      <div class="section-head">
+        <span class="section-number">03</span>
+        <h2>3. 🏥 Healthcare</h2>
+        <span class="count">10 Problems</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Problem Statement</th><th>Technology</th></tr></thead>
+          <tbody><tr>
+            <td>1</td>
+            <td>AI-Based Disease Risk Prediction</td>
+            <td><span class="tech">AI / ML</span></td>
+        </tr><tr>
+            <td>2</td>
+            <td>Digital Health Record Management</td>
+            <td><span class="tech">Cloud / Web</span></td>
+        </tr><tr>
+            <td>3</td>
+            <td>Medicine Availability Tracking</td>
+            <td><span class="tech">IoT / Web</span></td>
+        </tr><tr>
+            <td>4</td>
+            <td>Hospital Bed Availability System</td>
+            <td><span class="tech">IoT / Dashboard</span></td>
+        </tr><tr>
+            <td>5</td>
+            <td>Telemedicine Platform</td>
+            <td><span class="tech">Web / Mobile</span></td>
+        </tr><tr>
+            <td>6</td>
+            <td>Medical Report Analysis</td>
+            <td><span class="tech">NLP / AI</span></td>
+        </tr><tr>
+            <td>7</td>
+            <td>Emergency Ambulance Tracking</td>
+            <td><span class="tech">GPS / IoT</span></td>
+        </tr><tr>
+            <td>8</td>
+            <td>Rural Healthcare Monitoring</td>
+            <td><span class="tech">IoT / Mobile</span></td>
+        </tr><tr>
+            <td>9</td>
+            <td>AI-Based Medical Image Analysis</td>
+            <td><span class="tech">Computer Vision</span></td>
+        </tr><tr>
+            <td>10</td>
+            <td>Blood Bank Management System</td>
+            <td><span class="tech">Web / Mobile</span></td>
+        </tr></tbody>
+        </table>
+      </div>
+    </section>
+    
+    <section class="field-section" id="field-4">
+      <div class="section-head">
+        <span class="section-number">04</span>
+        <h2>4. 🚔 Police / Security</h2>
+        <span class="count">10 Problems</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Problem Statement</th><th>Technology</th></tr></thead>
+          <tbody><tr>
+            <td>1</td>
+            <td>Smart Emergency Response System</td>
+            <td><span class="tech">GPS / IoT</span></td>
+        </tr><tr>
+            <td>2</td>
+            <td>Crime Hotspot Prediction</td>
+            <td><span class="tech">ML / GIS</span></td>
+        </tr><tr>
+            <td>3</td>
+            <td>Missing Person Management</td>
+            <td><span class="tech">AI / GIS</span></td>
+        </tr><tr>
+            <td>4</td>
+            <td>Intelligent CCTV Monitoring</td>
+            <td><span class="tech">Computer Vision</span></td>
+        </tr><tr>
+            <td>5</td>
+            <td>Suspicious Activity Detection</td>
+            <td><span class="tech">AI / ML</span></td>
+        </tr><tr>
+            <td>6</td>
+            <td>Emergency SOS Platform</td>
+            <td><span class="tech">Mobile / GPS</span></td>
+        </tr><tr>
+            <td>7</td>
+            <td>Police Resource Management</td>
+            <td><span class="tech">Web / GIS</span></td>
+        </tr><tr>
+            <td>8</td>
+            <td>Digital Complaint Management</td>
+            <td><span class="tech">Web / NLP</span></td>
+        </tr><tr>
+            <td>9</td>
+            <td>Disaster Emergency Coordination</td>
+            <td><span class="tech">IoT / Cloud</span></td>
+        </tr><tr>
+            <td>10</td>
+            <td>Smart Patrol Management</td>
+            <td><span class="tech">GPS / Mobile</span></td>
+        </tr></tbody>
+        </table>
+      </div>
+    </section>
+    
+    <section class="field-section" id="field-5">
+      <div class="section-head">
+        <span class="section-number">05</span>
+        <h2>5. 🚦 Traffic / Transport</h2>
+        <span class="count">10 Problems</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Problem Statement</th><th>Technology</th></tr></thead>
+          <tbody><tr>
+            <td>1</td>
+            <td>Adaptive Traffic Signal System</td>
+            <td><span class="tech">IoT / AI</span></td>
+        </tr><tr>
+            <td>2</td>
+            <td>Traffic Congestion Prediction</td>
+            <td><span class="tech">ML</span></td>
+        </tr><tr>
+            <td>3</td>
+            <td>Smart Parking System</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>4</td>
+            <td>Public Transport Tracking</td>
+            <td><span class="tech">GPS</span></td>
+        </tr><tr>
+            <td>5</td>
+            <td>Accident Detection System</td>
+            <td><span class="tech">AI / IoT</span></td>
+        </tr><tr>
+            <td>6</td>
+            <td>Intelligent Route Optimization</td>
+            <td><span class="tech">AI / GIS</span></td>
+        </tr><tr>
+            <td>7</td>
+            <td>Smart Bus Stop Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>8</td>
+            <td>Vehicle Pollution Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>9</td>
+            <td>Road/Pothole Detection</td>
+            <td><span class="tech">Computer Vision</span></td>
+        </tr><tr>
+            <td>10</td>
+            <td>Emergency Vehicle Priority System</td>
+            <td><span class="tech">GPS / IoT</span></td>
+        </tr></tbody>
+        </table>
+      </div>
+    </section>
+    
+    <section class="field-section" id="field-6">
+      <div class="section-head">
+        <span class="section-number">06</span>
+        <h2>6. 🎓 Education</h2>
+        <span class="count">10 Problems</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Problem Statement</th><th>Technology</th></tr></thead>
+          <tbody><tr>
+            <td>1</td>
+            <td>AI-Based Personalized Learning</td>
+            <td><span class="tech">AI / ML</span></td>
+        </tr><tr>
+            <td>2</td>
+            <td>Student Performance Prediction</td>
+            <td><span class="tech">ML</span></td>
+        </tr><tr>
+            <td>3</td>
+            <td>Smart Attendance System</td>
+            <td><span class="tech">Computer Vision / RFID</span></td>
+        </tr><tr>
+            <td>4</td>
+            <td>Digital Skill Assessment Platform</td>
+            <td><span class="tech">Web / AI</span></td>
+        </tr><tr>
+            <td>5</td>
+            <td>AI-Based Career Guidance</td>
+            <td><span class="tech">AI / NLP</span></td>
+        </tr><tr>
+            <td>6</td>
+            <td>Automated Question Generation</td>
+            <td><span class="tech">Generative AI</span></td>
+        </tr><tr>
+            <td>7</td>
+            <td>Dropout Risk Prediction</td>
+            <td><span class="tech">ML</span></td>
+        </tr><tr>
+            <td>8</td>
+            <td>Digital Learning Resource Platform</td>
+            <td><span class="tech">Web / Cloud</span></td>
+        </tr><tr>
+            <td>9</td>
+            <td>Scholarship Management System</td>
+            <td><span class="tech">Web / Data Analytics</span></td>
+        </tr><tr>
+            <td>10</td>
+            <td>AI-Based Examination Monitoring</td>
+            <td><span class="tech">AI / Computer Vision</span></td>
+        </tr></tbody>
+        </table>
+      </div>
+    </section>
+    
+    <section class="field-section" id="field-7">
+      <div class="section-head">
+        <span class="section-number">07</span>
+        <h2>7. 🌱 Environment</h2>
+        <span class="count">10 Problems</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Problem Statement</th><th>Technology</th></tr></thead>
+          <tbody><tr>
+            <td>1</td>
+            <td>Real-Time Air Quality Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>2</td>
+            <td>Smart Waste Management</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>3</td>
+            <td>Plastic Waste Detection</td>
+            <td><span class="tech">Computer Vision</span></td>
+        </tr><tr>
+            <td>4</td>
+            <td>Environmental Pollution Prediction</td>
+            <td><span class="tech">ML</span></td>
+        </tr><tr>
+            <td>5</td>
+            <td>Smart Recycling Management</td>
+            <td><span class="tech">IoT / AI</span></td>
+        </tr><tr>
+            <td>6</td>
+            <td>Forest Fire Detection</td>
+            <td><span class="tech">AI / IoT</span></td>
+        </tr><tr>
+            <td>7</td>
+            <td>Noise Pollution Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>8</td>
+            <td>Carbon Footprint Monitoring</td>
+            <td><span class="tech">Data Analytics</span></td>
+        </tr><tr>
+            <td>9</td>
+            <td>Water Pollution Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>10</td>
+            <td>Green Cover Monitoring</td>
+            <td><span class="tech">GIS / Satellite Data</span></td>
+        </tr></tbody>
+        </table>
+      </div>
+    </section>
+    
+    <section class="field-section" id="field-8">
+      <div class="section-head">
+        <span class="section-number">08</span>
+        <h2>8. 🏙️ Smart City</h2>
+        <span class="count">10 Problems</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Problem Statement</th><th>Technology</th></tr></thead>
+          <tbody><tr>
+            <td>1</td>
+            <td>Smart Waste Bin Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>2</td>
+            <td>Smart Street Light Management</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>3</td>
+            <td>Smart Water Leakage Detection</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>4</td>
+            <td>Real-Time Air Quality Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>5</td>
+            <td>Smart Parking Management</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>6</td>
+            <td>Adaptive Traffic Signal</td>
+            <td><span class="tech">IoT / AI</span></td>
+        </tr><tr>
+            <td>7</td>
+            <td>Smart Flood &amp; Drainage Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>8</td>
+            <td>Smart Fire Detection</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>9</td>
+            <td>Public Water Tank Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>10</td>
+            <td>Smart Road/Pothole Monitoring</td>
+            <td><span class="tech">IoT / AI</span></td>
+        </tr></tbody>
+        </table>
+      </div>
+    </section>
+    
+    <section class="field-section" id="field-9">
+      <div class="section-head">
+        <span class="section-number">09</span>
+        <h2>9. 🏛️ Government Services / e-Governance</h2>
+        <span class="count">10 Problems</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Problem Statement</th><th>Technology</th></tr></thead>
+          <tbody><tr>
+            <td>1</td>
+            <td>Unified Citizen Service Portal</td>
+            <td><span class="tech">Web / Cloud</span></td>
+        </tr><tr>
+            <td>2</td>
+            <td>AI-Based Grievance Management</td>
+            <td><span class="tech">NLP / AI</span></td>
+        </tr><tr>
+            <td>3</td>
+            <td>Digital Document Verification</td>
+            <td><span class="tech">OCR / Blockchain</span></td>
+        </tr><tr>
+            <td>4</td>
+            <td>Government Scheme Eligibility System</td>
+            <td><span class="tech">AI / Rules Engine</span></td>
+        </tr><tr>
+            <td>5</td>
+            <td>Online Certificate Verification</td>
+            <td><span class="tech">Blockchain / QR</span></td>
+        </tr><tr>
+            <td>6</td>
+            <td>Citizen Feedback Analytics</td>
+            <td><span class="tech">NLP / ML</span></td>
+        </tr><tr>
+            <td>7</td>
+            <td>Government Office Queue Management</td>
+            <td><span class="tech">Web / IoT</span></td>
+        </tr><tr>
+            <td>8</td>
+            <td>Digital Public Service Tracking</td>
+            <td><span class="tech">Web / Mobile</span></td>
+        </tr><tr>
+            <td>9</td>
+            <td>Multilingual Government Chatbot</td>
+            <td><span class="tech">NLP / GenAI</span></td>
+        </tr><tr>
+            <td>10</td>
+            <td>Government Data Dashboard</td>
+            <td><span class="tech">Big Data / BI</span></td>
+        </tr></tbody>
+        </table>
+      </div>
+    </section>
+    
+    <section class="field-section" id="field-10">
+      <div class="section-head">
+        <span class="section-number">10</span>
+        <h2>10. 👩 Women &amp; Child Safety</h2>
+        <span class="count">10 Problems</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Problem Statement</th><th>Technology</th></tr></thead>
+          <tbody><tr>
+            <td>1</td>
+            <td>AI-Based Women Safety Alert System</td>
+            <td><span class="tech">AI / GPS</span></td>
+        </tr><tr>
+            <td>2</td>
+            <td>Safe Route Recommendation</td>
+            <td><span class="tech">AI / GIS</span></td>
+        </tr><tr>
+            <td>3</td>
+            <td>Smart Public Transport Safety</td>
+            <td><span class="tech">IoT / GPS</span></td>
+        </tr><tr>
+            <td>4</td>
+            <td>Smart Streetlight Safety Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>5</td>
+            <td>Child School Arrival Monitoring</td>
+            <td><span class="tech">RFID / IoT</span></td>
+        </tr><tr>
+            <td>6</td>
+            <td>Missing Child Management System</td>
+            <td><span class="tech">AI / GIS</span></td>
+        </tr><tr>
+            <td>7</td>
+            <td>Emergency Call Prioritization</td>
+            <td><span class="tech">NLP / AI</span></td>
+        </tr><tr>
+            <td>8</td>
+            <td>Women Safety Hotspot Mapping</td>
+            <td><span class="tech">GIS / ML</span></td>
+        </tr><tr>
+            <td>9</td>
+            <td>Child-Care Safety Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>10</td>
+            <td>Integrated Women &amp; Child Emergency Platform</td>
+            <td><span class="tech">AI / IoT</span></td>
+        </tr></tbody>
+        </table>
+      </div>
+    </section>
+    
+    <section class="field-section" id="field-11">
+      <div class="section-head">
+        <span class="section-number">11</span>
+        <h2>11. 💧 Water Management</h2>
+        <span class="count">10 Problems</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Problem Statement</th><th>Technology</th></tr></thead>
+          <tbody><tr>
+            <td>1</td>
+            <td>Smart Water Tank Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>2</td>
+            <td>Pipeline Leakage Detection</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>3</td>
+            <td>Water Quality Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>4</td>
+            <td>Smart Irrigation Water Management</td>
+            <td><span class="tech">IoT / AI</span></td>
+        </tr><tr>
+            <td>5</td>
+            <td>Groundwater Level Monitoring</td>
+            <td><span class="tech">IoT / GIS</span></td>
+        </tr><tr>
+            <td>6</td>
+            <td>Flood Water Level Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>7</td>
+            <td>Water Consumption Analytics</td>
+            <td><span class="tech">Big Data / IoT</span></td>
+        </tr><tr>
+            <td>8</td>
+            <td>Smart Rainwater Harvesting Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>9</td>
+            <td>Urban Drainage Monitoring</td>
+            <td><span class="tech">IoT / GIS</span></td>
+        </tr><tr>
+            <td>10</td>
+            <td>Water Demand Prediction</td>
+            <td><span class="tech">ML</span></td>
+        </tr></tbody>
+        </table>
+      </div>
+    </section>
+    
+    <section class="field-section" id="field-12">
+      <div class="section-head">
+        <span class="section-number">12</span>
+        <h2>12. ⚡ Energy</h2>
+        <span class="count">10 Problems</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Problem Statement</th><th>Technology</th></tr></thead>
+          <tbody><tr>
+            <td>1</td>
+            <td>Smart Electricity Meter Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>2</td>
+            <td>Electricity Theft Detection</td>
+            <td><span class="tech">ML / IoT</span></td>
+        </tr><tr>
+            <td>3</td>
+            <td>Energy Consumption Prediction</td>
+            <td><span class="tech">ML</span></td>
+        </tr><tr>
+            <td>4</td>
+            <td>Smart Streetlight Energy Optimization</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>5</td>
+            <td>Solar Power Monitoring</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>6</td>
+            <td>Smart Grid Fault Detection</td>
+            <td><span class="tech">AI / IoT</span></td>
+        </tr><tr>
+            <td>7</td>
+            <td>Renewable Energy Forecasting</td>
+            <td><span class="tech">ML</span></td>
+        </tr><tr>
+            <td>8</td>
+            <td>Building Energy Management</td>
+            <td><span class="tech">IoT</span></td>
+        </tr><tr>
+            <td>9</td>
+            <td>EV Charging Station Management</td>
+            <td><span class="tech">IoT / Cloud</span></td>
+        </tr><tr>
+            <td>10</td>
+            <td>Power Demand Prediction</td>
+            <td><span class="tech">ML</span></td>
+        </tr></tbody>
+        </table>
+      </div>
+    </section>
+    
+    <section class="field-section" id="field-13">
+      <div class="section-head">
+        <span class="section-number">13</span>
+        <h2>13. 🛰️ Defence / Geospatial</h2>
+        <span class="count">10 Problems</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Problem Statement</th><th>Technology</th></tr></thead>
+          <tbody><tr>
+            <td>1</td>
+            <td>GIS-Based Disaster Mapping</td>
+            <td><span class="tech">GIS</span></td>
+        </tr><tr>
+            <td>2</td>
+            <td>Satellite Image Analysis</td>
+            <td><span class="tech">AI / Computer Vision</span></td>
+        </tr><tr>
+            <td>3</td>
+            <td>Border Area Environmental Monitoring</td>
+            <td><span class="tech">IoT / GIS</span></td>
+        </tr><tr>
+            <td>4</td>
+            <td>Disaster Risk Mapping</td>
+            <td><span class="tech">GIS / ML</span></td>
+        </tr><tr>
+            <td>5</td>
+            <td>Emergency Location Intelligence</td>
+            <td><span class="tech">GPS / GIS</span></td>
+        </tr><tr>
+            <td>6</td>
+            <td>Land-Use Change Detection</td>
+            <td><span class="tech">Satellite / AI</span></td>
+        </tr><tr>
+            <td>7</td>
+            <td>Infrastructure Monitoring</td>
+            <td><span class="tech">GIS / IoT</span></td>
+        </tr><tr>
+            <td>8</td>
+            <td>Flood Risk Mapping</td>
+            <td><span class="tech">GIS / Satellite</span></td>
+        </tr><tr>
+            <td>9</td>
+            <td>Forest &amp; Border Terrain Monitoring</td>
+            <td><span class="tech">GIS / Remote Sensing</span></td>
+        </tr><tr>
+            <td>10</td>
+            <td>Geospatial Emergency Response System</td>
+            <td><span class="tech">GIS / AI</span></td>
+        </tr></tbody>
+        </table>
+      </div>
+    </section>
+    
+    <section class="field-section" id="field-14">
+      <div class="section-head">
+        <span class="section-number">14</span>
+        <h2>14. 💼 Employment / Skill Development</h2>
+        <span class="count">10 Problems</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Problem Statement</th><th>Technology</th></tr></thead>
+          <tbody><tr>
+            <td>1</td>
+            <td>AI-Based Job Recommendation</td>
+            <td><span class="tech">AI / ML</span></td>
+        </tr><tr>
+            <td>2</td>
+            <td>Skill Gap Analysis Platform</td>
+            <td><span class="tech">AI / Data Analytics</span></td>
+        </tr><tr>
+            <td>3</td>
+            <td>AI-Based Resume Analysis</td>
+            <td><span class="tech">NLP</span></td>
+        </tr><tr>
+            <td>4</td>
+            <td>Government Skill Training Tracker</td>
+            <td><span class="tech">Web / Cloud</span></td>
+        </tr><tr>
+            <td>5</td>
+            <td>Employment Opportunity Matching</td>
+            <td><span class="tech">ML</span></td>
+        </tr><tr>
+            <td>6</td>
+            <td>Career Recommendation System</td>
+            <td><span class="tech">AI</span></td>
+        </tr><tr>
+            <td>7</td>
+            <td>Skill Certification Verification</td>
+            <td><span class="tech">Blockchain / QR</span></td>
+        </tr><tr>
+            <td>8</td>
+            <td>Internship Matching Platform</td>
+            <td><span class="tech">AI / Web</span></td>
+        </tr><tr>
+            <td>9</td>
+            <td>Rural Employment Opportunity Platform</td>
+            <td><span class="tech">Web / Mobile</span></td>
+        </tr><tr>
+            <td>10</td>
+            <td>Workforce Demand Prediction</td>
+            <td><span class="tech">ML / Data Analytics</span></td>
+        </tr></tbody>
+        </table>
+      </div>
+    </section>
+    
+    <section class="field-section" id="field-15">
+      <div class="section-head">
+        <span class="section-number">15</span>
+        <h2>15. 💰 Finance / Tax / Fraud</h2>
+        <span class="count">10 Problems</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Problem Statement</th><th>Technology</th></tr></thead>
+          <tbody><tr>
+            <td>1</td>
+            <td>GST Invoice Fraud Detection</td>
+            <td><span class="tech">AI / ML / OCR</span></td>
+        </tr><tr>
+            <td>2</td>
+            <td>UPI Transaction Fraud Detection</td>
+            <td><span class="tech">ML</span></td>
+        </tr><tr>
+            <td>3</td>
+            <td>Bank Account Mule Detection</td>
+            <td><span class="tech">Graph ML</span></td>
+        </tr><tr>
+            <td>4</td>
+            <td>Fake Financial Document Detection</td>
+            <td><span class="tech">OCR / Computer Vision</span></td>
+        </tr><tr>
+            <td>5</td>
+            <td>Income Tax Evasion Risk Detection</td>
+            <td><span class="tech">ML</span></td>
+        </tr><tr>
+            <td>6</td>
+            <td>Fake Company/GST Registration Detection</td>
+            <td><span class="tech">ML</span></td>
+        </tr><tr>
+            <td>7</td>
+            <td>Duplicate Invoice Detection</td>
+            <td><span class="tech">NLP / Similarity</span></td>
+        </tr><tr>
+            <td>8</td>
+            <td>Government Scheme Payment Fraud Detection</td>
+            <td><span class="tech">ML</span></td>
+        </tr><tr>
+            <td>9</td>
+            <td>Loan Application Fraud Detection</td>
+            <td><span class="tech">ML / OCR</span></td>
+        </tr><tr>
+            <td>10</td>
+            <td>Financial Transaction Anomaly Dashboard</td>
+            <td><span class="tech">AI / Big Data</span></td>
+        </tr></tbody>
+        </table>
+      </div>
+    </section>
+    
+  </div>
+
+  <div class="note">
+    <strong>Note:</strong> These are organized as <strong>SIH-style problem statements for ideation/shortlisting</strong>.
+    They should not be represented as exact official SIH problem-statement titles unless verified against the current official SIH portal.
+  </div>
+</main>
+
+<footer>
+  SIH Problem Statement Portal &copy; 2026
+</footer>
+
+<script>
+const search = document.getElementById('search');
+const filter = document.getElementById('fieldFilter');
+const sectionsEl = [...document.querySelectorAll('.field-section')];
+
+function applyFilter() {
+  const q = search.value.toLowerCase().trim();
+  const selected = filter.value;
+
+  sectionsEl.forEach(section => {
+    const matchesField = selected === 'all' || section.id === selected;
+    const text = section.innerText.toLowerCase();
+    const matchesSearch = !q || text.includes(q);
+
+    section.style.display = (matchesField && matchesSearch) ? '' : 'none';
+  });
+}
+
+search.addEventListener('input', applyFilter);
+filter.addEventListener('change', applyFilter);
+</script>
+</body>
+</html>
